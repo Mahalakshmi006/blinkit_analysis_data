@@ -1,10 +1,10 @@
 Blinkit Sales Analysis – Power BI Dashboard
-📌 Project Overview
+ Project Overview
 
 This project analyzes Blinkit retail sales data using Power BI to understand business performance, outlet efficiency, product demand, and customer preferences.
 The interactive dashboard transforms raw data into meaningful insights to support data-driven decision making.
 
-🎯 Project Objectives
+Project Objectives
 
 Analyze overall sales performance using key KPIs
 
@@ -16,7 +16,7 @@ Study year-wise sales trends
 
 Build an interactive Power BI dashboard
 
-📊 Dataset Overview
+ Dataset Overview
 
 The dataset contains information related to:
 
@@ -28,7 +28,7 @@ Sales values and ratings
 
 Time-based sales data
 
-📈 Key Performance Indicators (KPIs)
+📈Key Performance Indicators (KPIs)
 
 Total Sales: 444.79K
 
